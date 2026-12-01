@@ -40,8 +40,8 @@ How to Run
 
 Author
 
-Rudra Singh
-Registration Number: NNM24AM044
+Tejas R Bhat 
+Registration Number: NNM24AM067
 
 Disclaimer
 
